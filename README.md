@@ -4,7 +4,7 @@ Yitzchak Shmalo
 
 Consider the functions x ↦ uᵀσ(Wx) on the ball of radius b_x in ℝᵈ, where σ is the ReLU function, W has n rows,
 ‖W‖_F ≤ B and |u| ≤ b, and put R = bBb_x/ε. For every width and dimension the fat-shattering dimension of this class
-at scale ε is at most R² up to logarithmic factors, and Vardi, Shamir and Srebro asked whether a better bound holds
+at scale ε is at most a constant times R², and Vardi, Shamir and Srebro asked whether a better bound holds
 when d is small. For fixed d ≥ 2 the exponent of R is 2(d−1)/(d+2): the fat-shattering dimension is at most a
 constant times R^(2(d−1)/(d+2)) log(2+R) for every width, and at least a constant times R^(2(d−1)/(d+2)) when the
 width is at least that large. The upper bound writes the networks through support functions of zonoids, as Bach did,
