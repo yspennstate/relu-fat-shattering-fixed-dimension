@@ -1,5 +1,7 @@
 # The fat-shattering dimension of norm-bounded two-layer ReLU networks in fixed dimension
 
+Zenodo: [doi:10.5281/zenodo.24284959](https://doi.org/10.5281/zenodo.24284959) (all versions).
+
 Yitzchak Shmalo
 
 Consider the functions x ↦ uᵀσ(Wx) on the ball of radius b_x in ℝᵈ, where σ is the ReLU function, W has n rows,
