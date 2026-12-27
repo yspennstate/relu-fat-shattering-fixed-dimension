@@ -1,5 +1,7 @@
 # The fat-shattering dimension of norm-bounded two-layer ReLU networks in fixed dimension
 
+[Paper (PDF)](paper/main.pdf)
+
 Zenodo: [doi:10.5281/zenodo.24284959](https://doi.org/10.5281/zenodo.24284959) (all versions).
 
 Yitzchak Shmalo
